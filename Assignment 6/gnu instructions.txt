@@ -1,0 +1,43 @@
+Terminal type is now 'qt'
+gnuplot> set terminal png transparent
+
+Terminal type is now 'png'
+Options are 'transparent nocrop enhanced size 640,480 font "arial,12.0" '
+gnuplot> set output "Degree 3"
+gnuplot> set xtics 1
+gnuplot> set ytics 1
+gnuplot> unset key
+gnuplot> set xrange[0:22]
+gnuplot> set yrange[0:18]
+
+gnuplot> set output "Degree 3.png"
+gnuplot> f(x) = 12.62 - (0.108108*(x-3.39)) + (0.160617*(x-3.39)*(x-7.83)) - (0.036130*(x-3.39)*(x-7.83)*(x-11.83))  
+gnuplot> print f(15.66)
+13.43011635731
+gnuplot> plot f(x) linewidth 2  
+
+  
+gnuplot> set output "Degree 4.png"  
+gnuplot> f(x) = 9.89 + 0.611413*(x-4.15) + 0.246337*(x-4.15)*(x-7.83) - 0.06033*(x-4.15)*(x-7.83)*(x-10.06) + 0.006084*(x-4.15)*(x-7.83)*(x-10.06)*(x-13.95)
+gnuplot> print f(17.21)
+12.5790134654168
+gnuplot> plot f(x) linewidth 2                                                                                                        
+                                                                                                                      
+
+gnuplot> set output "Degree 5.png"                                                                                                                                                                                                                                                                       
+gnuplot> f(x) = 9.89 + 0.611413*(x-4.15) + 0.246337*(x-4.15)*(x-7.83) - 0.060333*(x-4.15)*(x-7.83)*(x-10.06) + 0.005506*(x-4.15)*(x-7.
+83)*(x-10.06)*(x-13.95) + 0.000401*(x-4.15)*(x-7.83)*(x-10.06)*(x-13.95)*(x-15.66)     
+gnuplot> print f(17.76)
+13.8875781867588                                                                                                                                                                                                                                                                                                                                            
+gnuplot> plot f(x) linewidth 2    
+                                                                                                                                                                               
+                                                                                                                                                                                                                                                                                                                                                       
+gnuplot> set output "Degree 6.png"
+gnuplot> f(x) = 11.69 - 0.855263*(x-3.65) + 0.526206*(x-3.65)*(x-5.93) - 0.081034*(x-3.65)*(x-5.93)*(x-8.43) + 0.005557*(x-3.65)*(x-5.93)*(x-8.43)*(x-11.43) - 0.000155*(x-3.65)*(x-5.93)*(x-8.43)*(x-11.43)*(x-14.88) + 0.000131*(x-3.65)*(x-5.93)*(x-8.43)*(x-11.43)*(x-14.88)*(x-16.93)
+gnuplot> print f(17.7)
+14.4140915416797
+gnuplot> plot f(x) linewidth 2                                                                                                        
+                                                                                                                                      
+              
+gnuplot> save 'gnu instructions'
+gnuplot> save 'gnu instructions.txt'  

@@ -1,0 +1,4 @@
+C:/Users/hrush/CLionProjects/6. Regression and Interpolation/Regression/cmake-build-debug/CMakeFiles/Assignment_6.dir
+C:/Users/hrush/CLionProjects/6. Regression and Interpolation/Regression/cmake-build-debug/CMakeFiles/helper.dir
+C:/Users/hrush/CLionProjects/6. Regression and Interpolation/Regression/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/hrush/CLionProjects/6. Regression and Interpolation/Regression/cmake-build-debug/CMakeFiles/rebuild_cache.dir

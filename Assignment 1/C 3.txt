@@ -1,0 +1,65 @@
+#include <stdio.h>
+// Function for calculation in collatz comjecture.
+int function(int num){
+    if (num % 2 == 0)
+        return num/2; // Divide the number by 2 if it is even
+    else
+        return 3*num + 1; // Calculate 3n+1 if the number is odd
+        }
+
+int max(int arr[]){
+    int i = 0, max, num;
+    int size = sizeof(arr)/sizeof(int);
+    for (i; i < size; ++i){
+        if (arr[i] > max){
+            max = arr[i];
+            num = i + 1
+        }
+    }
+    return num;
+    
+}
+
+int main()
+{
+    int i;
+    int arr_op[999];
+    /* Defining required variables: 
+    num: To store the input intially and to store the calculation output
+    iter : number of iterations
+    op = orbit peak
+    num1 to store the initial number
+    flag: to be used to get iter of fsp only once
+    fsp to store the iteration number in first stopping point
+    */
+    for (i = 1; i < 1000; i++){
+        int num, iter = 0, op = 0, num1, flag1 = 0, fsp = 0, flag2 = 0; 
+        num = i; // Storing the initial number 
+        if (num == 1){
+            op = 1;
+            }
+        else if (num == 2){
+            fsp = 1;
+            op = 2;
+        }
+        else{
+            while (num > 2){
+                if (num > op)
+                    op = num;
+                if (num < i && fsp == 0){
+                    flag1 = 1;
+                    fsp = iter;
+                }
+                num = function(num);
+                iter++;
+                //printf("\n%d, %d", num, iter);
+            }
+        }
+        
+        //printf("\nFisrt stopping point: %d", fsp);
+        arr_op[i-1] = op;
+       // printf("\ni = %d, Orbit peak: %d",i, op);
+    }
+    printf("%d", max(arr_op));
+    
+}

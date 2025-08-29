@@ -1,0 +1,3 @@
+C:/Users/hrush/CLionProjects/Assignent 2/Chapra5.22/cmake-build-debug/CMakeFiles/Chapra5_22.dir
+C:/Users/hrush/CLionProjects/Assignent 2/Chapra5.22/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/hrush/CLionProjects/Assignent 2/Chapra5.22/cmake-build-debug/CMakeFiles/rebuild_cache.dir

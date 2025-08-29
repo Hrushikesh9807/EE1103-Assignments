@@ -1,0 +1,3 @@
+C:/Users/hrush/CLionProjects/4.Random Variables/A4_2/cmake-build-debug/CMakeFiles/A3_2.dir
+C:/Users/hrush/CLionProjects/4.Random Variables/A4_2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/hrush/CLionProjects/4.Random Variables/A4_2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
